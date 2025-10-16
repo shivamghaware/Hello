@@ -9,6 +9,6 @@ public class Hello {
 
     @GetMapping("/")
     public String hello(){
-        return "Hello World";
+        return "Hello Jenkins";
     }
 }
